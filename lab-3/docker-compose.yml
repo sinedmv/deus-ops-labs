@@ -1,0 +1,8 @@
+services:
+  cpp:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cpp-app
+    environment:
+      - MESSAGE=TestTestTest
